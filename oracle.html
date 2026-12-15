@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE SCENT WITHIN｜內在香氣 — KS PARFUMS</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo">
+        <img src="images/logo.png" alt="KS PARFUMS Logo">
+      </a>
+      <button class="menu-toggle" aria-label="開啟選單">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link"><span class="en">HOME</span><span class="zh">首頁</span></a></li>
+        <li><a href="about.html" class="nav-link"><span class="en">ABOUT</span><span class="zh">品牌故事</span></a></li>
+        <li><a href="collection.html" class="nav-link"><span class="en">COLLECTION</span><span class="zh">香水系列</span></a></li>
+        <li><a href="oracle.html" class="nav-link active"><span class="en">THE SCENT WITHIN</span><span class="zh">內在香氣</span></a></li>
+        <li><a href="campaign.html" class="nav-link"><span class="en">CAMPAIGN</span><span class="zh">品牌形象</span></a></li>
+        <li><a href="contact.html" class="nav-link"><span class="en">CONTACT</span><span class="zh">聯絡我們</span></a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <!-- 第一階段：遊戲入口 -->
+    <section id="stage-intro" class="section-pad-sm oracle-stage active visible">
+      <div class="container">
+        <div class="editorial-split">
+          <div>
+            <p class="en-title" style="color: var(--burgundy); letter-spacing: 0.28em;">THE SCENT WITHIN · ORACLE</p>
+            <h1 class="zh-title" style="font-size: clamp(2rem, 3.2vw, 2.6rem); margin: 0.8rem 0 1.5rem;">探索潛藏於靈魂深處的香氣面貌</h1>
+            <p style="margin-bottom: 1.5rem; color: #4c4641;">
+              每一種香氣，都是妳的其中一面。透過五道情境式心靈對話，傾聽此刻內在最真實的聲音，揭曉守護妳的女神指引與專屬法式香氛。
+            </p>
+            <p style="color: var(--burgundy); font-family: var(--font-zh-serif); margin-bottom: 2.6rem;">
+              ✦ 靜下心，跟隨直覺完成五道提問 ✦
+            </p>
+            <button id="btn-start-quiz" type="button" class="btn-luxury">
+              <span>開始探索我的香氣</span>
+              <span class="star-icon">✦</span>
+            </button>
+          </div>
+          <div class="editorial-image-frame" style="background-color: var(--ivory-light);">
+            <img src="images/oracle-hero.png" alt="KS PARFUMS 內在香氣占卜入口">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 第二階段：五道情境式心理測驗 -->
+    <section id="stage-quiz" class="section-pad-sm oracle-stage">
+      <div class="container">
+        <div style="text-align: center; margin-bottom: 2.5rem;">
+          <p class="en-title" style="color: var(--burgundy); letter-spacing: 0.25em;">INNER DIALOGUE</p>
+          <h2 class="zh-title" style="font-size: 1.65rem; margin-top: 0.4rem;">傾聽內心直覺</h2>
+        </div>
+
+        <div class="quiz-wrapper">
+          <div class="quiz-header">
+            <span id="quiz-step-label">QUESTION 1 / 5</span>
+            <span id="quiz-percent-label">20%</span>
+          </div>
+          <div class="quiz-progress-track">
+            <div id="quiz-progress-fill" class="quiz-progress-fill"></div>
+          </div>
+
+          <div id="quiz-question-box" class="quiz-question-box">
+            <h3 id="quiz-question-text" class="quiz-question-title"></h3>
+            <div id="quiz-options-container" class="quiz-options"></div>
+          </div>
+
+          <div class="quiz-nav-footer">
+            <button id="btn-prev-question" type="button" class="btn-text-back" disabled>← 上一題</button>
+            <span class="star-icon">✦</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 第四階段：占卜翻牌（完成全部五題後才出現） -->
+    <section id="stage-cards" class="section-pad-sm oracle-stage">
+      <div class="container">
+        <div style="text-align: center;">
+          <p class="en-title" style="color: var(--burgundy); letter-spacing: 0.28em;">THE ORACLE CARDS</p>
+          <h2 class="zh-title" style="font-size: 1.9rem; margin-top: 0.6rem;">循著直覺，選擇一張屬於妳的卡牌。</h2>
+          <div class="star-divider"><span class="star-icon">✦</span></div>
+        </div>
+
+        <div class="oracle-cards-grid">
+          <!-- 卡牌 1 -->
+          <div class="oracle-card-item" data-card-index="1">
+            <div class="oracle-card-flipper">
+              <div class="oracle-card-side back">
+                <img src="images/card-back.png" alt="占卜卡牌背面">
+              </div>
+              <div class="oracle-card-side front">
+                <img src="images/card-elegance.png" alt="女神卡牌正面">
+              </div>
+            </div>
+            <p class="en-title" style="text-align: center; margin-top: 1rem; font-size: 0.85rem; color: var(--champagne);">I</p>
+          </div>
+
+          <!-- 卡牌 2 -->
+          <div class="oracle-card-item" data-card-index="2">
+            <div class="oracle-card-flipper">
+              <div class="oracle-card-side back">
+                <img src="images/card-back.png" alt="占卜卡牌背面">
+              </div>
+              <div class="oracle-card-side front">
+                <img src="images/card-elegance.png" alt="女神卡牌正面">
+              </div>
+            </div>
+            <p class="en-title" style="text-align: center; margin-top: 1rem; font-size: 0.85rem; color: var(--champagne);">II</p>
+          </div>
+
+          <!-- 卡牌 3 -->
+          <div class="oracle-card-item" data-card-index="3">
+            <div class="oracle-card-flipper">
+              <div class="oracle-card-side back">
+                <img src="images/card-back.png" alt="占卜卡牌背面">
+              </div>
+              <div class="oracle-card-side front">
+                <img src="images/card-elegance.png" alt="女神卡牌正面">
+              </div>
+            </div>
+            <p class="en-title" style="text-align: center; margin-top: 1rem; font-size: 0.85rem; color: var(--champagne);">III</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 第五階段：女神與專屬香水結果解析 -->
+    <section id="stage-result" class="section-pad-sm oracle-stage" style="padding-bottom: 7rem;">
+      <div class="container">
+        <div class="result-showcase" style="text-align: center;">
+          <span class="star-icon" style="font-size: 1.3rem;">✦</span>
+          <p id="res-goddess-en" class="en-title" style="color: var(--champagne); font-size: 0.9rem; letter-spacing: 0.28em; margin-top: 0.8rem;"></p>
+          <h2 id="res-goddess-zh" class="zh-title" style="font-size: 2.3rem; color: var(--burgundy); margin: 0.4rem 0 0.8rem;"></h2>
+          <p id="res-scent-en" class="en-title" style="font-size: 1.8rem; color: var(--charcoal); margin-top: 1rem;"></p>
+          <p id="res-scent-zh" class="zh-title" style="font-size: 1.05rem; color: var(--burgundy); margin-top: 0.3rem;"></p>
+
+          <div class="result-visual-pair">
+            <div class="result-card-frame">
+              <img id="res-card-img" src="images/card-elegance.png" alt="對應女神卡牌">
+              <span class="en-title" style="font-size: 0.78rem; color: var(--champagne); margin-top: 0.9rem;">YOUR ARCHETYPE</span>
+            </div>
+            <div class="result-bottle-frame">
+              <img id="res-bottle-img" src="images/her-signature.png" alt="專屬推薦香水">
+              <span class="en-title" style="font-size: 0.78rem; color: var(--champagne); margin-top: 0.9rem;">YOUR SIGNATURE SCENT</span>
+            </div>
+          </div>
+
+          <p id="res-description" style="max-width: 640px; margin: 0 auto 1.8rem; color: #4c4641; font-size: 0.98rem;"></p>
+          <p id="res-notes" style="font-family: var(--font-zh-serif); font-size: 0.9rem; color: var(--burgundy); margin-bottom: 2.8rem;"></p>
+
+          <div style="display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap;">
+            <a id="res-product-link" href="her-signature.html" class="btn-luxury">探索專屬香氛</a>
+            <button id="btn-restart-oracle" type="button" class="btn-luxury" style="border-color: var(--milk-tea);">重新測驗</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="images/logo.png" alt="KS PARFUMS" style="height: 42px; margin-bottom: 1.2rem;">
+          <p class="en-italic" style="font-size: 1.15rem; color: var(--burgundy);">The Many Sides of You.</p>
+          <p style="font-size: 0.85rem; color: #5e5852; margin-top: 0.4rem;">每一種香氣，都是妳的其中一面。</p>
+        </div>
+        <div>
+          <h4 class="footer-title">NAVIGATION</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">HOME｜首頁</a></li>
+            <li><a href="about.html">ABOUT｜品牌故事</a></li>
+            <li><a href="collection.html">COLLECTION｜香水系列</a></li>
+            <li><a href="oracle.html">THE SCENT WITHIN｜內在香氣</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">FRAGRANCES</h4>
+          <ul class="footer-links">
+            <li><a href="her-signature.html">HER SIGNATURE</a></li>
+            <li><a href="wild-amber.html">WILD AMBER</a></li>
+            <li><a href="silk-soul.html">SILK &amp; SOUL</a></li>
+            <li><a href="campaign.html">CAMPAIGN｜品牌形象</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">MAISON KS</h4>
+          <p style="font-size: 0.85rem; color: #5e5852; margin-bottom: 1rem;">
+            法式輕奢女性香氛沙龍<br>
+            品牌形象展示網站
+          </p>
+          <a href="contact.html" style="font-size: 0.85rem; color: var(--burgundy); border-bottom: 1px solid var(--champagne);">CONTACT US｜聯絡我們 →</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 KS PARFUMS. All Rights Reserved.</span>
+        <span>✦ PARIS · TAIPEI ✦</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/oracle.js"></script>
+</body>
+</html>
